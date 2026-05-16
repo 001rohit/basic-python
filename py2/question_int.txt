@@ -1,0 +1,33 @@
+Basic Level
+WAP to check whether a number is even or odd.✅
+WAP to find the largest of two numbers.✅
+WAP to find the largest of three numbers.✅
+WAP to check whether a number is positive, negative, or zero.
+WAP to find the sum of digits of a number.
+WAP to reverse a number.
+WAP to check palindrome number.✅
+WAP to count digits in a number.
+WAP to find factorial of a number.✅
+WAP to check prime number.
+
+Intermediate Level
+WAP to print all prime numbers from 1 to N.
+WAP to find Armstrong number.
+WAP to print Fibonacci series.
+WAP to find LCM of two numbers.
+WAP to swap two numbers without using third variable.
+WAP to check perfect number.
+WAP to convert decimal to binary.
+WAP to find second largest number in a list.
+WAP to remove duplicate numbers from a list.
+Advanced Practice Questions
+WAP to check automorphic number.
+WAP to check neon number.
+WAP to find strong number.
+WAP to print multiplication table of a number.
+WAP to find power of a number without using **.
+WAP to count even and odd digits in a number.
+WAP to find smallest digit in a number.
+WAP to sort digits of a number in ascending order.
+WAP to check spy number.
+WAP to find sum of factorials of digits.
